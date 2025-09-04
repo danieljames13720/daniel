@@ -1,0 +1,27 @@
+2025-09-04 06:33:52,785 - INFO - ====== WebDriver manager ======
+2025-09-04 06:33:52,849 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-04 06:33:52,873 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-04 06:33:52,901 - INFO - There is no [linux64] chromedriver "140.0.7339.80" for browser google-chrome "140.0.7339" in cache
+2025-09-04 06:33:52,901 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-04 06:33:52,974 - INFO - WebDriver version 140.0.7339.80 selected
+2025-09-04 06:33:52,976 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/linux64/chromedriver-linux64.zip
+2025-09-04 06:33:52,977 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/linux64/chromedriver-linux64.zip
+2025-09-04 06:33:52,998 - INFO - Driver downloading response is 200
+2025-09-04 06:33:53,037 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-04 06:33:53,168 - INFO - Driver has been saved in cache [/home/ubuntu/.wdm/drivers/chromedriver/linux64/140.0.7339.80]
+2025-09-04 06:33:53,411 - INFO - Chrome driver initialized successfully
+2025-09-04 06:33:53,489 - INFO - Robots.txt content:
+2025-09-04 06:33:53,489 - INFO - <!DOCTYPE html>
+<html lang="en-US" theme="air-3-0">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <meta charset="utf-8">
+  <title>Challenge - Upwork</title>
+  <link rel="icon" href="https://upwork.com/favicon.ico">
+  <style>@font-face {
+  font-family: 'Neue Montreal';
+  src: url('data:font/woff2;base64,d09GMgABAAAAAkcgABIAAAAGMigAAkayAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGoPwKhuJlCQcmX4GYD9TVEFUJAC5ci+BfAqCkyCB33sLi04AMIf5NgE2AiQDlxgEIAWVNAewUhckGI9QW
+2025-09-04 06:33:53,490 - INFO - Starting to scrape: https://www.upwork.com/nx/search/jobs/?q=python
+2025-09-04 06:33:53,490 - INFO - Scraping page 1
+2025-09-04 06:34:05,962 - WARNING - No job tiles found on page
+2025-09-04 06:34:06,024 - INFO - Browser closed
