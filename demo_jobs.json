@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "generated_at": "2025-09-04T06:34:48.941779",
+    "total_jobs": 5,
+    "note": "This is sample data for demonstration purposes"
+  },
+  "jobs": [
+    {
+      "scraped_at": "2025-09-04T06:34:48.941553",
+      "title": "Python Developer - Web Applications",
+      "description": "We are looking for an experienced Python developer to build web applications using Django/Flask. Must have experience with REST APIs, databases, and cloud deployment.",
+      "budget": "$30-50/hour",
+      "skills": "Python, Django, Flask, PostgreSQL, AWS, REST API",
+      "client_info": "Verified client, 4.9 rating, 50+ jobs posted",
+      "posted_time": "2 hours ago",
+      "url": "https://example.com/job/python-developer-1"
+    },
+    {
+      "scraped_at": "2025-09-04T06:34:48.941573",
+      "title": "Full Stack Developer - React & Python",
+      "description": "Looking for a full-stack developer with React frontend and Python backend experience. Project involves building a data dashboard with real-time updates.",
+      "budget": "$3000-5000 fixed price",
+      "skills": "React, Python, JavaScript, Node.js, MongoDB, WebSockets",
+      "client_info": "Payment verified, 4.8 rating, 25+ jobs posted",
+      "posted_time": "5 hours ago",
+      "url": "https://example.com/job/fullstack-developer-1"
+    },
+    {
+      "scraped_at": "2025-09-04T06:34:48.941575",
+      "title": "Data Scientist - Machine Learning Project",
+      "description": "Seeking a data scientist to work on a machine learning project involving customer behavior analysis. Experience with scikit-learn and pandas required.",
+      "budget": "$40-60/hour",
+      "skills": "Python, Machine Learning, pandas, scikit-learn, Jupyter, SQL",
+      "client_info": "Verified client, 4.7 rating, 15+ jobs posted",
+      "posted_time": "1 day ago",
+      "url": "https://example.com/job/data-scientist-1"
+    },
+    {
+      "scraped_at": "2025-09-04T06:34:48.941576",
+      "title": "Python Automation Specialist",
+      "description": "Need someone to create Python scripts for automating business processes. Experience with web scraping, API integration, and task scheduling required.",
+      "budget": "$25-40/hour",
+      "skills": "Python, Automation, Web Scraping, APIs, Selenium, BeautifulSoup",
+      "client_info": "Payment verified, 4.6 rating, 30+ jobs posted",
+      "posted_time": "3 days ago",
+      "url": "https://example.com/job/automation-specialist-1"
+    },
+    {
+      "scraped_at": "2025-09-04T06:34:48.941576",
+      "title": "Backend Developer - FastAPI & PostgreSQL",
+      "description": "Building a high-performance API using FastAPI. Need experience with async programming, database optimization, and containerization with Docker.",
+      "budget": "$4000-7000 fixed price",
+      "skills": "Python, FastAPI, PostgreSQL, Docker, async programming, Redis",
+      "client_info": "Verified client, 4.9 rating, 40+ jobs posted",
+      "posted_time": "1 week ago",
+      "url": "https://example.com/job/backend-developer-1"
+    }
+  ]
+}

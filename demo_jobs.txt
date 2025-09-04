@@ -1,0 +1,74 @@
+DEMO JOB SCRAPER RESULTS
+==================================================
+Generated on: 2025-09-04 06:34:48
+Total jobs: 5
+
+NOTE: This is sample data for demonstration purposes.
+In a real scraper, this would be actual scraped data.
+==================================================
+
+JOB #1
+------------------------------
+Title: Python Developer - Web Applications
+Budget: $30-50/hour
+Skills: Python, Django, Flask, PostgreSQL, AWS, REST API
+Posted: 2 hours ago
+URL: https://example.com/job/python-developer-1
+Description: We are looking for an experienced Python developer to build web applications using Django/Flask. Must have experience with REST APIs, databases, and cloud deployment.
+Client Info: Verified client, 4.9 rating, 50+ jobs posted
+Scraped At: 2025-09-04T06:34:48.941553
+
+==================================================
+
+JOB #2
+------------------------------
+Title: Full Stack Developer - React & Python
+Budget: $3000-5000 fixed price
+Skills: React, Python, JavaScript, Node.js, MongoDB, WebSockets
+Posted: 5 hours ago
+URL: https://example.com/job/fullstack-developer-1
+Description: Looking for a full-stack developer with React frontend and Python backend experience. Project involves building a data dashboard with real-time updates.
+Client Info: Payment verified, 4.8 rating, 25+ jobs posted
+Scraped At: 2025-09-04T06:34:48.941573
+
+==================================================
+
+JOB #3
+------------------------------
+Title: Data Scientist - Machine Learning Project
+Budget: $40-60/hour
+Skills: Python, Machine Learning, pandas, scikit-learn, Jupyter, SQL
+Posted: 1 day ago
+URL: https://example.com/job/data-scientist-1
+Description: Seeking a data scientist to work on a machine learning project involving customer behavior analysis. Experience with scikit-learn and pandas required.
+Client Info: Verified client, 4.7 rating, 15+ jobs posted
+Scraped At: 2025-09-04T06:34:48.941575
+
+==================================================
+
+JOB #4
+------------------------------
+Title: Python Automation Specialist
+Budget: $25-40/hour
+Skills: Python, Automation, Web Scraping, APIs, Selenium, BeautifulSoup
+Posted: 3 days ago
+URL: https://example.com/job/automation-specialist-1
+Description: Need someone to create Python scripts for automating business processes. Experience with web scraping, API integration, and task scheduling required.
+Client Info: Payment verified, 4.6 rating, 30+ jobs posted
+Scraped At: 2025-09-04T06:34:48.941576
+
+==================================================
+
+JOB #5
+------------------------------
+Title: Backend Developer - FastAPI & PostgreSQL
+Budget: $4000-7000 fixed price
+Skills: Python, FastAPI, PostgreSQL, Docker, async programming, Redis
+Posted: 1 week ago
+URL: https://example.com/job/backend-developer-1
+Description: Building a high-performance API using FastAPI. Need experience with async programming, database optimization, and containerization with Docker.
+Client Info: Verified client, 4.9 rating, 40+ jobs posted
+Scraped At: 2025-09-04T06:34:48.941576
+
+==================================================
+
